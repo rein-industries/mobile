@@ -217,7 +217,10 @@ As verified against the pinned versions:
 Gemini CLI: models `gemini-2.5-pro` / `-flash` / `-flash-lite`; approval modes
 `default`, `auto_edit`, `yolo`, `plan`. Grok CLI: models `grok-4.5` /
 `grok-composer-2.5-fast`; efforts `high` / `medium` / `low`; permission modes
-`default`, `acceptEdits`, `plan`, `bypassPermissions`.
+`default`, `acceptEdits`, `plan`, `bypassPermissions`. Antigravity (`agy acp`):
+models probed live (e.g. `gemini-4-hydrogen`); efforts `low` / `medium` /
+`high` / `xhigh`; permission modes `default`, `accept-edits`, `auto`, `plan`,
+`bypassPermissions`.
 
 </details>
 
@@ -253,8 +256,8 @@ never carries prompts, files, or output.
 **Do I put API keys in the app?** No. Provider tokens stay on your computer.
 The app authenticates with a per-phone credential you can revoke.
 
-**Which agents does it work with?** Claude Code, Codex, Gemini, opencode, and
-Grok. Rein drives the official CLIs over the Agent Client Protocol.
+**Which agents does it work with?** Claude Code, Codex, Gemini, opencode,
+Grok, and Antigravity. Rein drives the official CLIs over the Agent Client Protocol.
 
 **What happens when my machine goes offline?** The workspace lets you know.
 Sessions resume and missed events replay when the bridge is back.

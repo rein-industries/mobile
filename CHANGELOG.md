@@ -3,6 +3,12 @@
 All notable changes to rein are documented here. Versions match
 GitHub Releases on this repo (built from private source).
 
+## [0.1.59] - 2026-12-02
+
+### Changes
+
+- Add Google Antigravity (agy) as a first-class harness (#74)
+
 ## [0.1.58] - 2026-11-11
 
 ### Changes
